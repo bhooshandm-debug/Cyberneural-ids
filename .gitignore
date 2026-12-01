@@ -1,0 +1,55 @@
+# Python & Virtualenvs
+__pycache__/
+*.py[cod]
+.venv/
+.mplconfig/
+.pytest_cache/
+venv/
+.vscode/
+.idea/
+
+# Secrets & Environment Files (keep templates only)
+.env
+.env.*
+backend/.env
+backend/.env.*
+backend/.secret_key
+!.env.example
+!backend/.env.example
+
+# Databases, Logs & Exposed Runtime Artifacts
+*.db
+*.sqlite*
+*.log
+backend/uploads/
+backend/generated_reports/
+outputs/**
+!outputs/.gitkeep
+
+# Datasets & Model Weights
+data/raw/**
+data/processed/**
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+models/*
+!models/.gitkeep
+backend/ml/saved_models/
+*.joblib
+*.h5
+*.keras
+*.sav
+*.pkl
+*.parquet
+
+# Temporary build/pip directories
+pip-build-tracker-*/
+pip-ephem-wheel-cache-*/
+pip-install-*/
+tmp*/
+
+# Frontend & Starter Node Artifacts
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+my-dashboard/node_modules/
+my-dashboard/dist/
